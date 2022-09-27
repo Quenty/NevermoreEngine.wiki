@@ -1,3 +1,4 @@
-Welcome to the NevermoreEngine wiki!
+Please see the following link:
 
-Here will be information and documentation on different API classes. 
+https://quenty.github.io/NevermoreEngine/
+
